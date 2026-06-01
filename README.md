@@ -20,7 +20,7 @@ The pipeline is the same for both environments. Replace `{env}` with
 Open and run **`Train_References_{env}.ipynb`**.
 
 This trains two reference policies per random seed using REINFORCE
-with a hand-coded baseline (OPPO):
+with a baseline (OPPO):
 
 - **pi_1**: the strong reference, saved when the policy reaches the
   task's optimal score
